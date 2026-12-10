@@ -29,6 +29,9 @@ date: 2026-10-21
 - [柑橘果实蝇（针蜂）防治技术](/articles/guoshiying/)
 - [柑橘天牛防治技术](/articles/tianniu/)
 - [柑橘根结线虫综合防治技术](/articles/xianchong/)
+- [柑橘花蕾蛆识别与防治技术](/articles/leiju/)
+- [柑橘煤烟病识别与防治技术](/articles/meiyan/)
+- [柑橘冬季清园技术](/articles/qingyuan/)
 
 ### 水肥与土壤
 - [柑橘水肥一体化周年管理方案](/articles/shuifei/)
@@ -36,11 +39,13 @@ date: 2026-10-21
 - [柑橘常见缺素症状识别与矫正](/articles/quesu/)
 - [柑橘裂果原因与防裂措施](/articles/liegou/)
 - [柑橘园杂草防控与化学除草使用规范](/articles/caocao/)
+- [柑橘园排灌系统建设](/articles/paiguan/)
 
 ### 花果管理
 - [柑橘保花保果与异常落花落果应对](/articles/baoguo/)
 - [柑橘大小年结果原因与调控技术](/articles/daxiaonian/)
 - [柑橘浮皮与枯水原因及预防措施](/articles/fupi/)
+- [柑橘果实套袋技术](/articles/taodai/)
 
 ### 修剪与梢期管理
 - [柑橘幼树整形与结果树修剪技术](/articles/xiujian/)
