@@ -10,8 +10,10 @@ date: 2026-10-21
 
 ### 品种与建园
 - [沃柑优质丰产栽培技术规程](/articles/wogan-zaopei/)
+- [柑橘主栽品种比较与引种选择](/articles/xuanpin/)
 - [爱媛38号（果冻橙）栽培技术要点](/articles/aiyuan38/)
 - [柑橘幼苗定植与移栽缓苗技术](/articles/dingzhi/)
+- [柑橘苗木选购与假植技术](/articles/miaomu/)
 - [柑橘高接换种技术](/articles/gaojie/)
 
 ### 病虫害绿色防控
@@ -42,6 +44,7 @@ date: 2026-10-21
 - [柑橘园排灌系统建设](/articles/paiguan/)
 
 ### 花果管理
+- [柑橘花芽分化与促花保花技术](/articles/cuhua/)
 - [柑橘保花保果与异常落花落果应对](/articles/baoguo/)
 - [柑橘大小年结果原因与调控技术](/articles/daxiaonian/)
 - [柑橘浮皮与枯水原因及预防措施](/articles/fupi/)
@@ -49,12 +52,14 @@ date: 2026-10-21
 
 ### 修剪与梢期管理
 - [柑橘幼树整形与结果树修剪技术](/articles/xiujian/)
+- [柑橘春梢管理与控梢技术](/articles/chunshao/)
 - [柑橘秋梢管理与结果母枝培养](/articles/qiushao/)
 
 ### 设施与灾害应对
 - [柑橘设施大棚避雨防冻栽培技术](/articles/dapeng/)
 - [柑橘冻害预防与灾后恢复技术](/articles/donghai/)
 - [柑橘日灼果预防技术](/articles/rishao/)
+- [柑橘台风灾后恢复与树势抢救](/articles/taifeng/)
 
 ### 采收与贮藏
 - [柑橘采收与采后保鲜贮藏技术](/articles/caishou/)
