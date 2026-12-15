@@ -22,6 +22,7 @@ date: 2026-10-21
 - [柑橘衰退病（CTV）识别与防控](/articles/tuishuai/)
 - [柑橘木虱监测与防治技术](/articles/muzhe/)
 - [柑橘红蜘蛛绿色防治技术](/articles/hongshizhu/)
+- [红蜘蛛爆发后怎么补救](/articles/hongshizhu-bujiu/)
 - [柑橘锈壁虱防治与黑皮果预防](/articles/xiubishi/)
 - [柑橘新梢蚜虫防治技术](/articles/yachong/)
 - [柑橘溃疡病识别与防治方案](/articles/kuiyangbing/)
@@ -45,6 +46,8 @@ date: 2026-10-21
 - [柑橘园杂草防控与化学除草使用规范](/articles/caocao/)
 - [柑橘园排灌系统建设](/articles/paiguan/)
 - [沃柑膨果期用什么肥](/articles/wogan-pengguo/)
+- [柑橘采果后还阳肥怎么施](/articles/huanyangfei/)
+- [酸性红壤怎么调pH适合柑橘](/articles/suanrang-ph/)
 
 ### 花果管理
 - [柑橘花芽分化与促花保花技术](/articles/cuhua/)
@@ -58,6 +61,7 @@ date: 2026-10-21
 - [柑橘春梢管理与控梢技术](/articles/chunshao/)
 - [柑橘秋梢管理与结果母枝培养](/articles/qiushao/)
 - [郁闭果园改造修剪](/articles/yubi-gaizao/)
+- [柑橘冬季修剪时间和方法](/articles/dongxiu/)
 
 ### 设施与灾害应对
 - [柑橘设施大棚避雨防冻栽培技术](/articles/dapeng/)
@@ -68,5 +72,6 @@ date: 2026-10-21
 ### 采收与贮藏
 - [柑橘采收与采后保鲜贮藏技术](/articles/caishou/)
 - [留树保鲜防落果措施](/articles/liushu-baoxian/)
+- [柑橘冷库贮藏温度和湿度控制](/articles/lengku/)
 
 > 技术内容持续更新；用药与栽培措施以当地农业农村部门、植保站指导为准。
