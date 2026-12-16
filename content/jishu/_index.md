@@ -10,12 +10,12 @@ date: 2026-10-21
 
 ### 品种与建园
 - [沃柑优质丰产栽培技术规程](/articles/wogan-zaopei/)
-- [柑橘主栽品种比较与引种选择](/articles/xuanpin/)
 - [爱媛38号（果冻橙）栽培技术要点](/articles/aiyuan38/)
-- [柑橘幼苗定植与移栽缓苗技术](/articles/dingzhi/)
+- [柑橘主栽品种比较与引种选择](/articles/xuanpin/)
 - [柑橘苗木选购与假植技术](/articles/miaomu/)
-- [柑橘高接换种技术](/articles/gaojie/)
 - [香橙砧木和枳砧区别](/articles/zhenmu-qubie/)
+- [柑橘幼苗定植与移栽缓苗技术](/articles/dingzhi/)
+- [柑橘高接换种技术](/articles/gaojie/)
 
 ### 病虫害绿色防控
 - [柑橘黄龙病综合防控技术](/articles/huanglongbing/)
@@ -25,43 +25,44 @@ date: 2026-10-21
 - [红蜘蛛爆发后怎么补救](/articles/hongshizhu-bujiu/)
 - [柑橘锈壁虱防治与黑皮果预防](/articles/xiubishi/)
 - [柑橘新梢蚜虫防治技术](/articles/yachong/)
+- [柑橘花蕾蛆识别与防治技术](/articles/leiju/)
 - [柑橘溃疡病识别与防治方案](/articles/kuiyangbing/)
+- [柑橘疮痂病什么时候打药](/articles/chuangjia/)
 - [柑橘炭疽病识别与综合防治](/articles/tanjubing/)
 - [柑橘蚧壳虫识别与防治技术](/articles/jiekechong/)
+- [柑橘煤烟病识别与防治技术](/articles/meiyan/)
 - [柑橘潜叶蛾防治与秋梢护梢技术](/articles/qianye/)
 - [柑橘脚腐病与根腐病防治技术](/articles/jiaofu/)
 - [柑橘果实蝇（针蜂）防治技术](/articles/guoshiying/)
 - [柑橘天牛防治技术](/articles/tianniu/)
 - [柑橘根结线虫综合防治技术](/articles/xianchong/)
-- [柑橘花蕾蛆识别与防治技术](/articles/leiju/)
-- [柑橘煤烟病识别与防治技术](/articles/meiyan/)
 - [柑橘冬季清园技术](/articles/qingyuan/)
-- [柑橘疮痂病什么时候打药](/articles/chuangjia/)
 
 ### 水肥与土壤
 - [柑橘水肥一体化周年管理方案](/articles/shuifei/)
+- [沃柑膨果期用什么肥](/articles/wogan-pengguo/)
+- [柑橘采果后还阳肥怎么施](/articles/huanyangfei/)
 - [柑橘园土壤改良与生草栽培技术](/articles/turang/)
+- [酸性红壤怎么调pH适合柑橘](/articles/suanrang-ph/)
 - [柑橘常见缺素症状识别与矫正](/articles/quesu/)
 - [柑橘裂果原因与防裂措施](/articles/liegou/)
 - [柑橘园杂草防控与化学除草使用规范](/articles/caocao/)
 - [柑橘园排灌系统建设](/articles/paiguan/)
-- [沃柑膨果期用什么肥](/articles/wogan-pengguo/)
-- [柑橘采果后还阳肥怎么施](/articles/huanyangfei/)
-- [酸性红壤怎么调pH适合柑橘](/articles/suanrang-ph/)
 
 ### 花果管理
-- [柑橘花芽分化与促花保花技术](/articles/cuhua/)
 - [柑橘保花保果与异常落花落果应对](/articles/baoguo/)
+- [柑橘花芽分化与促花保花技术](/articles/cuhua/)
 - [柑橘大小年结果原因与调控技术](/articles/daxiaonian/)
 - [柑橘浮皮与枯水原因及预防措施](/articles/fupi/)
 - [柑橘果实套袋技术](/articles/taodai/)
+- [留树保鲜防落果措施](/articles/liushu-baoxian/)
 
 ### 修剪与梢期管理
 - [柑橘幼树整形与结果树修剪技术](/articles/xiujian/)
-- [柑橘春梢管理与控梢技术](/articles/chunshao/)
-- [柑橘秋梢管理与结果母枝培养](/articles/qiushao/)
-- [郁闭果园改造修剪](/articles/yubi-gaizao/)
 - [柑橘冬季修剪时间和方法](/articles/dongxiu/)
+- [柑橘秋梢管理与结果母枝培养](/articles/qiushao/)
+- [柑橘春梢管理与控梢技术](/articles/chunshao/)
+- [郁闭果园改造修剪](/articles/yubi-gaizao/)
 
 ### 设施与灾害应对
 - [柑橘设施大棚避雨防冻栽培技术](/articles/dapeng/)
@@ -71,7 +72,6 @@ date: 2026-10-21
 
 ### 采收与贮藏
 - [柑橘采收与采后保鲜贮藏技术](/articles/caishou/)
-- [留树保鲜防落果措施](/articles/liushu-baoxian/)
 - [柑橘冷库贮藏温度和湿度控制](/articles/lengku/)
 
 > 技术内容持续更新；用药与栽培措施以当地农业农村部门、植保站指导为准。
