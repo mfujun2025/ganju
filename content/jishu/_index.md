@@ -16,6 +16,7 @@ date: 2026-10-21
 - [香橙砧木和枳砧区别](/articles/zhenmu-qubie/)
 - [柑橘幼苗定植与移栽缓苗技术](/articles/dingzhi/)
 - [柑橘高接换种技术](/articles/gaojie/)
+- [沙田柚与蜜柚优质栽培要点](/articles/miyou/)
 
 ### 病虫害绿色防控
 - [柑橘黄龙病综合防控技术](/articles/huanglongbing/)
@@ -37,6 +38,8 @@ date: 2026-10-21
 - [柑橘天牛防治技术](/articles/tianniu/)
 - [柑橘根结线虫综合防治技术](/articles/xianchong/)
 - [柑橘冬季清园技术](/articles/qingyuan/)
+- [柑橘树脂病（流胶病）识别与防治](/articles/zhishubing/)
+- [柑橘卷叶蛾识别与防治技术](/articles/juanye/)
 
 ### 水肥与土壤
 - [柑橘水肥一体化周年管理方案](/articles/shuifei/)
@@ -48,6 +51,7 @@ date: 2026-10-21
 - [柑橘裂果原因与防裂措施](/articles/liegou/)
 - [柑橘园杂草防控与化学除草使用规范](/articles/caocao/)
 - [柑橘园排灌系统建设](/articles/paiguan/)
+- [柑橘生物有机肥与菌肥使用技术](/articles/shengwu/)
 
 ### 花果管理
 - [柑橘保花保果与异常落花落果应对](/articles/baoguo/)
@@ -56,6 +60,7 @@ date: 2026-10-21
 - [柑橘浮皮与枯水原因及预防措施](/articles/fupi/)
 - [柑橘果实套袋技术](/articles/taodai/)
 - [留树保鲜防落果措施](/articles/liushu-baoxian/)
+- [柑橘果实着色与增甜提质栽培](/articles/youzhi/)
 
 ### 修剪与梢期管理
 - [柑橘幼树整形与结果树修剪技术](/articles/xiujian/)
