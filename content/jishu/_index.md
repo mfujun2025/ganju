@@ -43,6 +43,7 @@ date: 2026-10-21
 
 ### 水肥与土壤
 - [柑橘水肥一体化周年管理方案](/articles/shuifei/)
+- [柑橘幼树一到三年施肥方案](/articles/youshu-feifei/)
 - [沃柑膨果期用什么肥](/articles/wogan-pengguo/)
 - [柑橘采果后还阳肥怎么施](/articles/huanyangfei/)
 - [柑橘园土壤改良与生草栽培技术](/articles/turang/)
@@ -50,17 +51,20 @@ date: 2026-10-21
 - [柑橘常见缺素症状识别与矫正](/articles/quesu/)
 - [柑橘裂果原因与防裂措施](/articles/liegou/)
 - [柑橘园杂草防控与化学除草使用规范](/articles/caocao/)
+- [柑橘除草剂药害症状与缓解补救](/articles/yaohai/)
 - [柑橘园排灌系统建设](/articles/paiguan/)
 - [柑橘生物有机肥与菌肥使用技术](/articles/shengwu/)
 
 ### 花果管理
 - [柑橘保花保果与异常落花落果应对](/articles/baoguo/)
+- [柑橘盛花期管理与阴雨异常天气应对](/articles/huakai/)
 - [柑橘花芽分化与促花保花技术](/articles/cuhua/)
 - [柑橘大小年结果原因与调控技术](/articles/daxiaonian/)
 - [柑橘浮皮与枯水原因及预防措施](/articles/fupi/)
 - [柑橘果实套袋技术](/articles/taodai/)
 - [留树保鲜防落果措施](/articles/liushu-baoxian/)
 - [柑橘果实着色与增甜提质栽培](/articles/youzhi/)
+- [柑橘果面光洁与外观提质技术](/articles/guomian/)
 
 ### 修剪与梢期管理
 - [柑橘幼树整形与结果树修剪技术](/articles/xiujian/)
@@ -73,6 +77,7 @@ date: 2026-10-21
 - [柑橘设施大棚避雨防冻栽培技术](/articles/dapeng/)
 - [柑橘冻害预防与灾后恢复技术](/articles/donghai/)
 - [柑橘日灼果预防技术](/articles/rishao/)
+- [柑橘夏季高温伏旱管理要点](/articles/xiatian/)
 - [柑橘台风灾后恢复与树势抢救](/articles/taifeng/)
 
 ### 采收与贮藏
