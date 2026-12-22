@@ -17,6 +17,7 @@ date: 2026-10-21
 - [柑橘幼苗定植与移栽缓苗技术](/articles/dingzhi/)
 - [柑橘高接换种技术](/articles/gaojie/)
 - [沙田柚与蜜柚优质栽培要点](/articles/miyou/)
+- [柑橘果园规划建园与株行距设计](/articles/jianyuan-guihua/)
 
 ### 病虫害绿色防控
 - [柑橘黄龙病综合防控技术](/articles/huanglongbing/)
@@ -40,6 +41,7 @@ date: 2026-10-21
 - [柑橘冬季清园技术](/articles/qingyuan/)
 - [柑橘树脂病（流胶病）识别与防治](/articles/zhishubing/)
 - [柑橘卷叶蛾识别与防治技术](/articles/juanye/)
+- [柑橘蜗牛蛞蝓防治技术](/articles/woniu/)
 
 ### 水肥与土壤
 - [柑橘水肥一体化周年管理方案](/articles/shuifei/)
@@ -54,6 +56,7 @@ date: 2026-10-21
 - [柑橘除草剂药害症状与缓解补救](/articles/yaohai/)
 - [柑橘园排灌系统建设](/articles/paiguan/)
 - [柑橘生物有机肥与菌肥使用技术](/articles/shengwu/)
+- [柑橘测土配方施肥与施肥量计算](/articles/tupei/)
 
 ### 花果管理
 - [柑橘保花保果与异常落花落果应对](/articles/baoguo/)
@@ -72,6 +75,7 @@ date: 2026-10-21
 - [柑橘秋梢管理与结果母枝培养](/articles/qiushao/)
 - [柑橘春梢管理与控梢技术](/articles/chunshao/)
 - [郁闭果园改造修剪](/articles/yubi-gaizao/)
+- [柑橘夏季修剪与抹芽摘心技术](/articles/xiuxia/)
 
 ### 设施与灾害应对
 - [柑橘设施大棚避雨防冻栽培技术](/articles/dapeng/)
@@ -83,5 +87,6 @@ date: 2026-10-21
 ### 采收与贮藏
 - [柑橘采收与采后保鲜贮藏技术](/articles/caishou/)
 - [柑橘冷库贮藏温度和湿度控制](/articles/lengku/)
+- [柑橘贮藏期绿霉病青霉病防治](/articles/zangmei/)
 
 > 技术内容持续更新；用药与栽培措施以当地农业农村部门、植保站指导为准。
