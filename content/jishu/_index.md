@@ -12,6 +12,7 @@ date: 2026-10-21
 - [沃柑优质丰产栽培技术规程](/articles/wogan-zaopei/)
 - [爱媛38号（果冻橙）栽培技术要点](/articles/aiyuan38/)
 - [柑橘主栽品种比较与引种选择](/articles/xuanpin/)
+- [沃柑和无核沃柑哪个好](/articles/wuguo-wogan/)
 - [柑橘苗木选购与假植技术](/articles/miaomu/)
 - [香橙砧木和枳砧区别](/articles/zhenmu-qubie/)
 - [柑橘幼苗定植与移栽缓苗技术](/articles/dingzhi/)
@@ -51,6 +52,8 @@ date: 2026-10-21
 - [柑橘园土壤改良与生草栽培技术](/articles/turang/)
 - [酸性红壤怎么调pH适合柑橘](/articles/suanrang-ph/)
 - [柑橘常见缺素症状识别与矫正](/articles/quesu/)
+- [柑橘缺镁叶片黄化怎么补](/articles/queimei/)
+- [柑橘缺锌小叶病矫治](/articles/quexin/)
 - [柑橘裂果原因与防裂措施](/articles/liegou/)
 - [柑橘园杂草防控与化学除草使用规范](/articles/caocao/)
 - [柑橘除草剂药害症状与缓解补救](/articles/yaohai/)
@@ -83,6 +86,10 @@ date: 2026-10-21
 - [柑橘日灼果预防技术](/articles/rishao/)
 - [柑橘夏季高温伏旱管理要点](/articles/xiatian/)
 - [柑橘台风灾后恢复与树势抢救](/articles/taifeng/)
+
+### 农事日历
+- [2月柑橘园管理要点](/articles/calendar-feb/)
+- [5月保果关键措施](/articles/calendar-may/)
 
 ### 采收与贮藏
 - [柑橘采收与采后保鲜贮藏技术](/articles/caishou/)
