@@ -16,6 +16,7 @@ date: 2026-10-21
 - [柑橘苗木选购与假植技术](/articles/miaomu/)
 - [香橙砧木和枳砧区别](/articles/zhenmu-qubie/)
 - [柑橘幼苗定植与移栽缓苗技术](/articles/dingzhi/)
+- [柑橘容器苗定植上圃技术要点](/articles/container-miao/)
 - [柑橘高接换种技术](/articles/gaojie/)
 - [沙田柚与蜜柚优质栽培要点](/articles/miyou/)
 - [柑橘果园规划建园与株行距设计](/articles/jianyuan-guihua/)
@@ -46,6 +47,8 @@ date: 2026-10-21
 
 ### 水肥与土壤
 - [柑橘水肥一体化周年管理方案](/articles/shuifei/)
+- [柑橘一年施几次肥？周年施肥次数与时间安排](/articles/fertilizer-times/)
+- [梅雨季节柑橘园排水防涝技术要点](/articles/meiyu-paishui/)
 - [柑橘幼树一到三年施肥方案](/articles/youshu-feifei/)
 - [沃柑膨果期用什么肥](/articles/wogan-pengguo/)
 - [柑橘采果后还阳肥怎么施](/articles/huanyangfei/)
@@ -90,6 +93,8 @@ date: 2026-10-21
 ### 农事日历
 - [2月柑橘园管理要点](/articles/calendar-feb/)
 - [5月保果关键措施](/articles/calendar-may/)
+- [8月柑橘园放秋梢时间与管理要点](/articles/calendar-aug/)
+- [11月柑橘园采收后管理要点](/articles/calendar-nov/)
 
 ### 采收与贮藏
 - [柑橘采收与采后保鲜贮藏技术](/articles/caishou/)
