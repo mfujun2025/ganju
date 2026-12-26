@@ -20,6 +20,10 @@ date: 2026-10-21
 - [柑橘高接换种技术](/articles/gaojie/)
 - [沙田柚与蜜柚优质栽培要点](/articles/miyou/)
 - [柑橘果园规划建园与株行距设计](/articles/jianyuan-guihua/)
+- [2026年适合种植什么柑橘品种](/articles/pinzhong-2026/)
+- [新果园引种注意事项](/articles/yinzhong-zhuyi/)
+- [新果园规划种植密度](/articles/zhongzhi-midu/)
+- [柑橘定植坑开挖标准](/articles/dingzhikeng/)
 
 ### 病虫害绿色防控
 - [柑橘黄龙病综合防控技术](/articles/huanglongbing/)
@@ -87,6 +91,7 @@ date: 2026-10-21
 - [柑橘春梢管理与控梢技术](/articles/chunshao/)
 - [郁闭果园改造修剪](/articles/yubi-gaizao/)
 - [柑橘夏季修剪与抹芽摘心技术](/articles/xiuxia/)
+- [夏梢为什么要抹除](/articles/xiashao-mochu/)
 
 ### 设施与灾害应对
 - [柑橘设施大棚避雨防冻栽培技术](/articles/dapeng/)
