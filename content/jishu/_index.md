@@ -63,6 +63,7 @@ date: 2026-10-21
 - [柑橘常见缺素症状识别与矫正](/articles/quesu/)
 - [柑橘缺镁叶片黄化怎么补](/articles/queimei/)
 - [柑橘缺锌小叶病矫治](/articles/quexin/)
+- [柑橘缺硼症状识别与矫治](/articles/quebang/)
 - [柑橘裂果原因与防裂措施](/articles/liegou/)
 - [柑橘园杂草防控与化学除草使用规范](/articles/caocao/)
 - [柑橘除草剂药害症状与缓解补救](/articles/yaohai/)
@@ -83,6 +84,8 @@ date: 2026-10-21
 - [柑橘果实着色与增甜提质栽培](/articles/youzhi/)
 - [柑橘果面光洁与外观提质技术](/articles/guomian/)
 - [柑橘花皮果形成原因与综合预防](/articles/huapi/)
+- [柑橘幼树提早结果与早丰产管理](/articles/zaojie/)
+- [柑橘花期授粉与辅助授粉技术](/articles/fenmian/)
 
 ### 修剪与梢期管理
 - [柑橘幼树整形与结果树修剪技术](/articles/xiujian/)
@@ -92,6 +95,7 @@ date: 2026-10-21
 - [郁闭果园改造修剪](/articles/yubi-gaizao/)
 - [柑橘夏季修剪与抹芽摘心技术](/articles/xiuxia/)
 - [夏梢为什么要抹除](/articles/xiashao-mochu/)
+- [柑橘修剪伤口保护与愈合处理](/articles/shangkou/)
 
 ### 设施与灾害应对
 - [柑橘设施大棚避雨防冻栽培技术](/articles/dapeng/)
@@ -110,5 +114,6 @@ date: 2026-10-21
 - [柑橘采收与采后保鲜贮藏技术](/articles/caishou/)
 - [柑橘冷库贮藏温度和湿度控制](/articles/lengku/)
 - [柑橘贮藏期绿霉病青霉病防治](/articles/zangmei/)
+- [柑橘采后分级包装与商品果处理](/articles/fenbao/)
 
 > 技术内容持续更新；用药与栽培措施以当地农业农村部门、植保站指导为准。
