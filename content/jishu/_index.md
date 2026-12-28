@@ -18,6 +18,7 @@ date: 2026-10-21
 - [柑橘幼苗定植与移栽缓苗技术](/articles/dingzhi/)
 - [柑橘容器苗定植上圃技术要点](/articles/container-miao/)
 - [柑橘高接换种技术](/articles/gaojie/)
+- [柑橘嫁接育苗与砧木培育技术](/articles/miaoyu/)
 - [沙田柚与蜜柚优质栽培要点](/articles/miyou/)
 - [柑橘果园规划建园与株行距设计](/articles/jianyuan-guihua/)
 - [2026年适合种植什么柑橘品种](/articles/pinzhong-2026/)
@@ -49,6 +50,8 @@ date: 2026-10-21
 - [柑橘树脂病（流胶病）识别与防治](/articles/zhishubing/)
 - [柑橘卷叶蛾识别与防治技术](/articles/juanye/)
 - [柑橘蜗牛蛞蝓防治技术](/articles/woniu/)
+- [柑橘脂点黄斑病识别与防治](/articles/huangbanbing/)
+- [柑橘粉虱识别与防治技术](/articles/fenshi/)
 
 ### 水肥与土壤
 - [柑橘水肥一体化周年管理方案](/articles/shuifei/)
@@ -64,6 +67,7 @@ date: 2026-10-21
 - [柑橘缺镁叶片黄化怎么补](/articles/queimei/)
 - [柑橘缺锌小叶病矫治](/articles/quexin/)
 - [柑橘缺硼症状识别与矫治](/articles/quebang/)
+- [柑橘缺钙症状识别与补钙技术](/articles/quegai/)
 - [柑橘裂果原因与防裂措施](/articles/liegou/)
 - [柑橘园杂草防控与化学除草使用规范](/articles/caocao/)
 - [柑橘除草剂药害症状与缓解补救](/articles/yaohai/)
@@ -96,6 +100,7 @@ date: 2026-10-21
 - [柑橘夏季修剪与抹芽摘心技术](/articles/xiuxia/)
 - [夏梢为什么要抹除](/articles/xiashao-mochu/)
 - [柑橘修剪伤口保护与愈合处理](/articles/shangkou/)
+- [柑橘衰老树更新复壮修剪](/articles/gengxin/)
 
 ### 设施与灾害应对
 - [柑橘设施大棚避雨防冻栽培技术](/articles/dapeng/)
