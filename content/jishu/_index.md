@@ -20,6 +20,7 @@ date: 2026-10-21
 - [柑橘高接换种技术](/articles/gaojie/)
 - [柑橘嫁接育苗与砧木培育技术](/articles/miaoyu/)
 - [沙田柚与蜜柚优质栽培要点](/articles/miyou/)
+- [砂糖橘优质丰产栽培技术要点](/articles/shatangju/)
 - [柑橘果园规划建园与株行距设计](/articles/jianyuan-guihua/)
 - [2026年适合种植什么柑橘品种](/articles/pinzhong-2026/)
 - [新果园引种注意事项](/articles/yinzhong-zhuyi/)
@@ -55,12 +56,14 @@ date: 2026-10-21
 
 ### 水肥与土壤
 - [柑橘水肥一体化周年管理方案](/articles/shuifei/)
+- [柑橘滴灌施肥方案与水肥配比](/articles/diguan-feifei/)
 - [柑橘一年施几次肥？周年施肥次数与时间安排](/articles/fertilizer-times/)
 - [梅雨季节柑橘园排水防涝技术要点](/articles/meiyu-paishui/)
 - [柑橘幼树一到三年施肥方案](/articles/youshu-feifei/)
 - [沃柑膨果期用什么肥](/articles/wogan-pengguo/)
 - [柑橘采果后还阳肥怎么施](/articles/huanyangfei/)
 - [柑橘园土壤改良与生草栽培技术](/articles/turang/)
+- [柑橘园生草栽培好处与草种选择](/articles/shengcao/)
 - [柑橘根系养护与壮根管理技术](/articles/genxi/)
 - [酸性红壤怎么调pH适合柑橘](/articles/suanrang-ph/)
 - [柑橘常见缺素症状识别与矫正](/articles/quesu/)
@@ -93,6 +96,7 @@ date: 2026-10-21
 
 ### 修剪与梢期管理
 - [柑橘幼树整形与结果树修剪技术](/articles/xiujian/)
+- [柑橘幼树定干整形方法](/articles/dinggan-zhengxing/)
 - [柑橘冬季修剪时间和方法](/articles/dongxiu/)
 - [柑橘秋梢管理与结果母枝培养](/articles/qiushao/)
 - [柑橘春梢管理与控梢技术](/articles/chunshao/)
@@ -117,6 +121,7 @@ date: 2026-10-21
 
 ### 采收与贮藏
 - [柑橘采收与采后保鲜贮藏技术](/articles/caishou/)
+- [柑橘采摘标准与一果两剪操作](/articles/caizhai-biaozhun/)
 - [柑橘冷库贮藏温度和湿度控制](/articles/lengku/)
 - [柑橘贮藏期绿霉病青霉病防治](/articles/zangmei/)
 - [柑橘采后分级包装与商品果处理](/articles/fenbao/)
