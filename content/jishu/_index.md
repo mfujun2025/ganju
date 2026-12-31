@@ -22,6 +22,7 @@ date: 2026-10-21
 - [沙田柚与蜜柚优质栽培要点](/articles/miyou/)
 - [砂糖橘优质丰产栽培技术要点](/articles/shatangju/)
 - [温州蜜柑优质丰产栽培技术要点](/articles/wenzhou-migan/)
+- [脐橙优质丰产栽培技术要点](/articles/qicheng/)
 - [柑橘果园规划建园与株行距设计](/articles/jianyuan-guihua/)
 - [2026年适合种植什么柑橘品种](/articles/pinzhong-2026/)
 - [新果园引种注意事项](/articles/yinzhong-zhuyi/)
@@ -55,6 +56,7 @@ date: 2026-10-21
 - [柑橘脂点黄斑病识别与防治](/articles/huangbanbing/)
 - [柑橘粉虱识别与防治技术](/articles/fenshi/)
 - [柑橘灰霉病识别与花期防治](/articles/huimeibing/)
+- [柑橘黑斑病识别与防治](/articles/heibanbing/)
 
 ### 水肥与土壤
 - [柑橘水肥一体化周年管理方案](/articles/shuifei/)
@@ -76,6 +78,7 @@ date: 2026-10-21
 - [柑橘裂果原因与防裂措施](/articles/liegou/)
 - [柑橘园杂草防控与化学除草使用规范](/articles/caocao/)
 - [柑橘除草剂药害症状与缓解补救](/articles/yaohai/)
+- [柑橘肥害识别与补救措施](/articles/feihai/)
 - [柑橘园排灌系统建设](/articles/paiguan/)
 - [柑橘生物有机肥与菌肥使用技术](/articles/shengwu/)
 - [柑橘测土配方施肥与施肥量计算](/articles/tupei/)
@@ -85,6 +88,7 @@ date: 2026-10-21
 - [柑橘保花保果与异常落花落果应对](/articles/baoguo/)
 - [柑橘盛花期管理与阴雨异常天气应对](/articles/huakai/)
 - [柑橘花芽分化与促花保花技术](/articles/cuhua/)
+- [柑橘环割促花保果操作技术](/articles/huange/)
 - [柑橘大小年结果原因与调控技术](/articles/daxiaonian/)
 - [柑橘疏花疏果操作技术与留果量](/articles/shuhuashuguo/)
 - [柑橘落叶原因与冬季保叶技术](/articles/luoye/)
@@ -112,6 +116,7 @@ date: 2026-10-21
 ### 设施与灾害应对
 - [柑橘设施大棚避雨防冻栽培技术](/articles/dapeng/)
 - [柑橘冻害预防与灾后恢复技术](/articles/donghai/)
+- [柑橘树干涂白与冬季护干技术](/articles/tubai/)
 - [柑橘日灼果预防技术](/articles/rishao/)
 - [柑橘夏季高温伏旱管理要点](/articles/xiatian/)
 - [柑橘台风灾后恢复与树势抢救](/articles/taifeng/)
