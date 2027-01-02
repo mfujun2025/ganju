@@ -28,6 +28,7 @@ date: 2026-10-21
 - [新果园引种注意事项](/articles/yinzhong-zhuyi/)
 - [新果园规划种植密度](/articles/zhongzhi-midu/)
 - [柑橘定植坑开挖标准](/articles/dingzhikeng/)
+- [柑橘计划密植与成龄期间伐技术](/articles/mijian-jianfa/)
 
 ### 病虫害绿色防控
 - [柑橘黄龙病综合防控技术](/articles/huanglongbing/)
@@ -57,6 +58,7 @@ date: 2026-10-21
 - [柑橘粉虱识别与防治技术](/articles/fenshi/)
 - [柑橘灰霉病识别与花期防治](/articles/huimeibing/)
 - [柑橘黑斑病识别与防治](/articles/heibanbing/)
+- [柑橘农药安全间隔期与轮换用药原则](/articles/yaoji-lunhuan/)
 
 ### 水肥与土壤
 - [柑橘水肥一体化周年管理方案](/articles/shuifei/)
@@ -83,6 +85,7 @@ date: 2026-10-21
 - [柑橘生物有机肥与菌肥使用技术](/articles/shengwu/)
 - [柑橘测土配方施肥与施肥量计算](/articles/tupei/)
 - [柑橘叶面肥使用技术与喷施要点](/articles/yemianfei/)
+- [柑橘旱季灌溉保墒与水分管理](/articles/hanji-guangai/)
 
 ### 花果管理
 - [柑橘保花保果与异常落花落果应对](/articles/baoguo/)
@@ -100,6 +103,8 @@ date: 2026-10-21
 - [柑橘花皮果形成原因与综合预防](/articles/huapi/)
 - [柑橘幼树提早结果与早丰产管理](/articles/zaojie/)
 - [柑橘花期授粉与辅助授粉技术](/articles/fenmian/)
+- [柑橘叶果比与合理负载判断](/articles/yeguobi/)
+- [柑橘壮果膨大期管理要点](/articles/zhuangguo-qijian/)
 
 ### 修剪与梢期管理
 - [柑橘幼树整形与结果树修剪技术](/articles/xiujian/)
